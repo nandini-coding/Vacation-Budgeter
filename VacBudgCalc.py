@@ -31,5 +31,5 @@ def VacationBudget ():
     print("The final budget for your vacation to " + country + " is: $" + str(TotalExpns))
     if backup == True:
         print("The emergency funds amount is: $"+ str(bckupcash))
-    #now return the total cost
-    return TotalExpns
+    #now return the total cost and backup cash
+    return TotalExpns, bckupcash
