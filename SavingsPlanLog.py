@@ -1,4 +1,4 @@
-# IN PROGRESS ****
+# will update and comment on Sunday as needed - joel
 def SavingsPlanLog(saving_period, savings_goal, TotalExpns):
   totalsaved = 0
   next_week = 0
