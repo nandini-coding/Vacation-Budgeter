@@ -3,10 +3,10 @@
 
 from ast import While
 
-def VacationBudget (country, costA, costB, costC, costD, costE):
+def VacationBudget ():
     # first add all costs
 
-    TotalExpns = costA + costB + costC +costD + costE
+    TotalExpns = flightCosts + lodgingCosts + foodCosts + tourismCosts + souvenirCosts
 
     # Now ask the user if they want backup cash
     # If yes then ask what percentage
