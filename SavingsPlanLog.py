@@ -36,4 +36,4 @@ def SavingsPlanLog(totalwks, wklysav, budgetleft):
         else:
             print("No weeks remaining")
             # That is, the user has reached the end of the saving period
-  return totalsaved
+  return totalsaved, budgetleft
