@@ -7,53 +7,36 @@ def currencyExchange(USD, ISO):
   if ISO == "EUR":
     currency = "Euros"
     exR = 0.914
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "JPY":
     currency = "Japanese Yen"
     exR = 159.56
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "GBP":
     currency = "British Pound Sterlings"
     exR = 0.7634
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "CNY":
     currency = "Chinese Renminbi/Yuan"
     exR = 6.6563
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "CHF":
     currency = "Swiss Francs"
     exR = 0.8361
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "AUD":
     currency = "Australian Dollars"
     exR = 1.5040
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "CAD":
     currency = "Canadian Dollars"
     exR = 1.4253
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "HKD":
     currency = "Hong Kong Dollar"
     exR = 7.8298
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "SGD":
     currency = "Singaporean Dollars"
     exR = 1.29
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
   elif ISO == "INR":
     currency = "Indian Rupees"
     exR = 92.9955
-    converted = float(USD * exR)
-    exRate = f"1 USD = {exR} {ISO}"
+  
+  converted = float(USD * exR)
+  exRate = f"1 USD = {exR} {ISO}"
   print(f"\nYou can find the amount of US dollars in {currency} by using the following equation: \n[the amount in {ISO}] =[the amount in USD] X [the exchange rate]\n")
   print(f"The exchange rate is the value of one currency expressed using the value of another. In our case, it is the value of {ISO} in terms of USD \nWe will be using the exchange rates as of Nov 28, 2026.")
   print(f"Your amount of US dollars ({USD} dollars) in {currency} is approximately {converted:.2f}, using the exchange rate of {exRate}.")
@@ -69,7 +52,7 @@ if usingC == 0:
   if example == 0:
     print("Alright, that's alright by me!")
   elif example == 1:
-    USD = int(input("Okay, Lets use the Japanese Yen as our example. Please enter the amount of money in USD you plan on having on hand during your vacation: "))
+    USD = int(input("Okay, lets use the Japanese Yen as our example. Please enter the amount of money in USD you plan on having on hand during your vacation: "))
     ISO = "JPY"
     currencyExchange(USD, ISO)
 
@@ -78,8 +61,7 @@ elif usingC == 2:
   example = int(input("Would you still like a demonstration of an exchange rate in action? If yes, type 1. If no, type 0: "))
   if example == 0:
     print("Alright, that's alright by me!")
-  elif example == 1:
-    USD = int(input("Okay, Lets use the Japanese Yen as our example. Please enter the amount of money in USD you plan on having on hand during your vacation: "))
+    USD = int(input("Okay, lets use the Japanese Yen as our example. Please enter the amount of money in USD you plan on having on hand during your vacation: "))
     ISO = "JPY"
     currencyExchange(USD, ISO)
 
