@@ -32,7 +32,7 @@ def VacationBudget (country, flightCosts, lodgingCosts, foodCosts, tourismCosts,
     # If yes then ask what percentage
     bckupcash = 0
     backup = False
-    print ("Would you like to add an emergency fund to your total budget? n/This may be useful in case of an emergency")
+    print ("Would you like to add an emergency fund to your total budget?\nThis may be useful in case of an emergency")
     # A bit of answer checking. the function wont accept anything but yes or no, otherwise it will ask again
     while backup == False:
         response = input("Please enter yes or no: ")
@@ -93,14 +93,19 @@ def SavingsPlan(budget):
         else:
             print("\nThis plan is not viable. You can either:\nReconsider your savings time\nPut more money towards your budget\n")
             totalwks = int(input("For how many weeks will you be saving? "))
-            answer = int(input ("Will you add more money towards your savings now? Enter 1 if yes "))
+            answer = int(input ("Will you add more money towards your savings now? Enter 1 if yes or 2 if no\n"))
             if answer == 1:
                 budgetleft -= int(input("How much would you like to put towards your savings? "))
+            elif answer == 2:
+                continue
+            else:
+                print("Invalid input. Please enter 1 or 2")
+              
 
     # BTW I'm adding a lot of loops to get as little error messages as possible
     # The function above will only break when the savings plan is actually feasible for the user
 
-    print(f"You will be saving for {totalwks} weeks\nYou should save ${wlkysav} per week to reach your budget goal of ${budget}\n You have ${budgetleft} left to reach your goal\n")
+    print(f"You will be saving for {totalwks} weeks\nYou should save ${wlkysav} per week to reach your budget goal of ${budget}\nYou have ${budgetleft} left to reach your goal\n")
     return totalwks, wlkysav, budgetleft
 
 # logs each week of the plan
@@ -135,7 +140,7 @@ def SavingsPlanLog(totalwks, wklysav, budgetleft):
         next_week_goal = wklysav + amount_missed
         next_week = i + 1
         # This is needed to trigger the condition introduced in line 10
-        print(f"You should save ${next_week_goal} next week.")
+        print(f"You should save ${next_week_goal} next week. Afterwards, you may continue saving ${wklysav} per week.")
       elif anomalyinput == "2":
         remaining_weeks = totalwks - i
         if remaining_weeks > 0:
@@ -274,13 +279,13 @@ def StartCurrencyExch():
             print("Okay, that's alright by me!")
     # User DOES want an example
         if example == 1:
-            USD = int(input("Okay, lets use the Japanese Yen as our example. Please enter the amount of money in USD you plan on having on hand during your vacation: "))
+            USD = int(input("Okay, let's use the Japanese Yen as our example. Please enter the amount of money in USD you plan on having on hand during your vacation: "))
             ISO = "JPY"
             currencyExchange(USD, ISO)
     #If the user is traveling somewhere that DOES use any of the above currencies
     elif usingC == 1:
-        ISO = input("Great! Please let me know the ISO code for the country's currency (in CAPITAL LETTERS; it is in parenthesis next to the currency name above): ")
-        USD = int(input("Please enter the amount of money in USD you plan on having on hand during your vacation:"))
+        ISO = input("Great! Please let me know the ISO code for the country's currency (in CAPITAL LETTERS; it is in parentheses next to the currency name above): ")
+        USD = int(input("Please enter the amount of money in USD you plan on having on hand during your vacation: $"))
         currencyExchange(USD, ISO)
 
 # Main code
