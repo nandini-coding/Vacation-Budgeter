@@ -292,12 +292,12 @@ elif startcode == 1:
     print("\nOk, please enter the destination of your vacation\nThen, enter the estimated costs for each of the following:\n Flight Costs\n Lodging Costs\n Food Costs\n Tourism Costs\n Souvenir Costs\n")
     vacatInfo = vacaInformation()
 
-    destChoice = vacatInfo[destination]
-    flight1 = vacatInfo[flight]
-    lodging2 = vacatInfo[lodging]
-    food3 = vacatInfo[food]
-    tourism4 = vacatInfo[tourism]
-    souvenir5 = vacatInfo[souvenirs]
+    destChoice = vacatInfo["destination"]
+    flight1 = vacatInfo["flight"]
+    lodging2 = vacatInfo["lodging"]
+    food3 = vacatInfo["food"]
+    tourism4 = vacatInfo["tourism"]
+    souvenir5 = vacatInfo["souvenirs"]
 
     completebudg = VacationBudget(destChoice, flight1, lodging2, food3, tourism4, souvenir5)
     TotalBudget = completebudg[0]
