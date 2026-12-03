@@ -331,7 +331,7 @@ elif startcode == 1:
 # After the execution of the main code, stretch goal code is executed
 
 while True:
-    UserAnswer = int(input("\nWould you view information on currency exchange?\nEnter 1 if yes, 2 if no\n"))
+    UserAnswer = int(input("\nWould you like to view information on currency exchange?\nEnter 1 if yes, 2 if no\n"))
     if UserAnswer == 2:
         print("Ok")
         break
