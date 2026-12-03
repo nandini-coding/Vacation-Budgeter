@@ -11,9 +11,10 @@ Testing was done by entering different values while coding and observing what th
 The only import was the import of the build in class While, although that was not quite utilized in this program
 # Program location
 Each part in this repository contains a function, while the complete program is on the file VacationBudgeterMain.py
-# Shubi
+# Contributions
+## Shubi
 Created the initial file for gathering inputs and created both functions for the stretch goal. Also created the initial pseudocode for the program
-# Joel
+## Joel
 Created a new function for gathering inputs, as well as the functions SavingsPlanLog and Conclusions. Also helped update functions and adjust the final program 
-# Nandini
+## Nandini
 Created the Vacation Budget and the SavingsPlan functions. Also added all functions to the main file and created the code to execute all the functions and adjust the code as needed.
