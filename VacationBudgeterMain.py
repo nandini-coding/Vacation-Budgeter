@@ -12,18 +12,18 @@ Ask the user to enter their estimated souvenir costs
 MetBudgetGoal is False """
 def vacaInformation():
   destination = input("Enter destination: ")
-  flightCosts = int(input("Enter estimated flight costs: "))
-  lodgingCosts = int(input("Enter estimated lodging costs: "))
-  foodCosts = int(input("Enter estimated food costs: "))
-  tourismCosts = int(input("Enter estimated tourism costs: "))
-  souvenirCosts = int(input("Enter estimated souvenir costs: "))
+  flightCosts = int(input("Enter estimated flight costs: $"))
+  lodgingCosts = int(input("Enter estimated lodging costs: $"))
+  foodCosts = int(input("Enter estimated food costs: $"))
+  tourismCosts = int(input("Enter estimated tourism costs: $"))
+  souvenirCosts = int(input("Enter estimated souvenir costs: $"))
   return {"destination": destination, "flight": flightCosts, "lodging": lodgingCosts, "food": foodCosts, "tourism": tourismCosts, "souvenirs": souvenirCosts}
 
 # calculates vacation budget
 
 from ast import While
 
-def VacationBudget (country, flightCosts, lodgingCosts, foodCosts, tourismCosts, souvenirCosts):
+def VacationBudget (destination, flightCosts, lodgingCosts, foodCosts, tourismCosts, souvenirCosts):
     # first add all costs
 
     TotalExpns = flightCosts + lodgingCosts + foodCosts + tourismCosts + souvenirCosts
@@ -52,6 +52,15 @@ def VacationBudget (country, flightCosts, lodgingCosts, foodCosts, tourismCosts,
         print(f"The emergency funds amount is ${bckupcash}")
     #now return the total cost and backup cash
     return TotalExpns, bckupcash
+    with open("VacationBudgeter.txt", "w") as file:
+      file.write(f"This is your budget and costs for your vacation to {destination}.")
+      file.write(f"Flight costs: ${flightCosts}")
+      file.write(f"Lodging costs: ${lodgingCosts}")
+      file.write(f"Food costs: ${foodCosts}")
+      file.write(f"Tourism costs: ${tourismCosts}")
+      file.write(f"Souvenir costs: ${souvenirCosts}")
+      file.write(f"Total budget: ${TotalExpns}")
+      file.write(f"Emergency funds: ${bckpcash}\n")
 
 # creates a plan for reaching budget
 
