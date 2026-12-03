@@ -37,7 +37,7 @@ def VacationBudget (destination, flightCosts, lodgingCosts, foodCosts, tourismCo
     while backup == False:
         response = input("Please enter yes or no: ")
         if response.lower() == "yes":
-            bckupcash = int(input("Enter the amount of funds you would like to add to your backup fund: "))
+            bckupcash = int(input("Enter the amount of funds you would like to add to your backup fund: $"))
             backup = True
         elif response.lower() == "no":
             break
@@ -47,20 +47,21 @@ def VacationBudget (destination, flightCosts, lodgingCosts, foodCosts, tourismCo
     #Add the backup cash to the total cost
     #Put an if statement and print the new total cost and the extra savings amount
     TotalExpns += bckupcash
-    print(f"The final budget for your vacation to {country} is: ${TotalExpns}")
+    print(f"The final budget for your vacation to {destination} is: ${TotalExpns}")
     if backup == True:
         print(f"The emergency funds amount is ${bckupcash}")
+    # create a text file storing the budgeting information
+    with open("VacationBudgeter.txt", "w") as file:
+      file.write(f"This is your budget and costs for your vacation to {destination}.\n")
+      file.write(f"Flight costs: ${flightCosts}\n")
+      file.write(f"Lodging costs: ${lodgingCosts}\n")
+      file.write(f"Food costs: ${foodCosts}\n")
+      file.write(f"Tourism costs: ${tourismCosts}\n")
+      file.write(f"Souvenir costs: ${souvenirCosts}\n")
+      file.write(f"Total budget: ${TotalExpns}\n")
+      file.write(f"Emergency funds: ${bckupcash}\n")
     #now return the total cost and backup cash
     return TotalExpns, bckupcash
-    with open("VacationBudgeter.txt", "w") as file:
-      file.write(f"This is your budget and costs for your vacation to {destination}.")
-      file.write(f"Flight costs: ${flightCosts}")
-      file.write(f"Lodging costs: ${lodgingCosts}")
-      file.write(f"Food costs: ${foodCosts}")
-      file.write(f"Tourism costs: ${tourismCosts}")
-      file.write(f"Souvenir costs: ${souvenirCosts}")
-      file.write(f"Total budget: ${TotalExpns}")
-      file.write(f"Emergency funds: ${bckpcash}\n")
 
 # creates a plan for reaching budget
 
