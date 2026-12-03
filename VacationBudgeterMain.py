@@ -2,15 +2,8 @@
 # The program really starts executing on line 283
 # collects data for vacation budget
 
-"""Ask the user to enter their destination country
-Ask the user to enter their vacation duration
-Ask the user to enter their estimated flight costs
-Ask the user to enter their estimated lodging costs
-Ask the user to enter their estimated food costs
-Ask the user to enter their estimated tourism costs
-Ask the user to enter their estimated souvenir costs
-MetBudgetGoal is False """
 def vacaInformation():
+  # Ask the user to enter their destination country, vacation duration, and flight/lodging/food/tourism/souvenir costs
   destination = input("Enter destination: ")
   flightCosts = int(input("Enter estimated flight costs: $"))
   lodgingCosts = int(input("Enter estimated lodging costs: $"))
